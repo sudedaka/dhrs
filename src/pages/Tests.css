@@ -1,0 +1,31 @@
+.tests-page { background: #F5F7FA; display: flex; flex-direction: column; height: 100%; }
+.tests-content { flex: 1; overflow-y: auto; padding: 52px 20px 120px; scrollbar-width: none; display: flex; flex-direction: column; gap: 14px; }
+.tests-content::-webkit-scrollbar { display: none; }
+.tests-header { display: flex; align-items: center; gap: 12px; }
+.back-btn { width: 32px; height: 32px; border-radius: 8px; background: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,0.06); flex-shrink: 0; }
+.tests-title { font-size: 20px; font-weight: 800; color: #0F172A; }
+.tabs { display: flex; background: white; border-radius: 12px; padding: 4px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
+.tab { flex: 1; padding: 9px; border-radius: 9px; font-size: 13px; font-weight: 600; color: #64748B; background: none; transition: all 0.2s; }
+.tab.active { background: #1A6FD4; color: white; }
+.list { display: flex; flex-direction: column; gap: 10px; }
+.test-card { background: white; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
+.test-card-top { width: 100%; background: none; display: flex; align-items: center; gap: 12px; padding: 14px; }
+.test-icon-wrap { width: 40px; height: 40px; border-radius: 12px; background: #EAF2FF; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.test-info { flex: 1; text-align: left; }
+.test-type { font-size: 14px; font-weight: 700; color: #0F172A; }
+.test-meta { font-size: 11px; color: #94A3B8; margin-top: 2px; }
+.test-badge { font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px; flex-shrink: 0; }
+.test-badge.normal { background: #D1FAF0; color: #00C9A7; }
+.test-badge.attention { background: #FEF3C7; color: #F5A623; }
+.test-results { border-top: 1px solid #F1F5F9; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+.result-row { display: flex; align-items: center; gap: 8px; }
+.result-name { flex: 1; font-size: 13px; font-weight: 600; color: #0F172A; }
+.result-range { font-size: 11px; color: #94A3B8; }
+.result-value { font-size: 13px; font-weight: 700; min-width: 80px; text-align: right; }
+.diagnosis-card { background: white; border-radius: 14px; padding: 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
+.diag-top { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.diag-icon-wrap { width: 40px; height: 40px; border-radius: 12px; background: #EAF2FF; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.diag-info { flex: 1; }
+.diag-title { font-size: 14px; font-weight: 700; color: #0F172A; }
+.diag-meta { font-size: 11px; color: #94A3B8; margin-top: 2px; }
+.diag-note { font-size: 13px; color: #64748B; line-height: 1.6; background: #F8FAFC; border-radius: 8px; padding: 10px; }
